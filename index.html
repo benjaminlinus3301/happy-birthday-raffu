@@ -33,7 +33,9 @@ h1,h2{font-family:'Playfair Display',serif}h1{font-size:clamp(2.7rem,8vw,5.5rem)
 section{padding:80px 20px;max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:clamp(2.2rem,6vw,3.5rem);margin:8px 0;color:#a94361}.section-head p{color:#806b6c;line-height:1.7}
 .tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0 35px}.tab{border:1px solid #f0c8ce;background:#fff;color:#94616b;padding:11px 20px;border-radius:99px;cursor:pointer;font-weight:700}.tab.active{background:#a94361;color:white;border-color:#a94361}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photo-card{background:#fff;padding:10px 10px 15px;border-radius:18px;box-shadow:0 10px 28px #6d37420d;transform:rotate(var(--tilt));transition:.25s}.photo-card:hover{transform:translateY(-7px) rotate(0deg);box-shadow:0 18px 35px #6d37421c}.photo-card img{width:100%;height:300px;object-fit:cover;border-radius:12px;display:block}.photo-card p{text-align:center;margin:12px 4px 0;font-family:'Playfair Display',serif;font-size:1.08rem;color:#8f5361}
-.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.memory-card{background:white;border-radius:16px;padding:9px;box-shadow:0 10px 25px #6d37420d;cursor:pointer;transition:.2s}.memory-card:hover{transform:translateY(-5px)}.memory-card img{width:100%;height:260px;object-fit:cover;object-position:top;border-radius:10px;display:block}.memory-card p{font-size:.9rem;text-align:center;color:#805d65;margin:10px 5px 5px}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.video-note{max-width:760px;margin:22px auto 0;padding:22px;background:#fff;border:1px dashed #e8b8c2;border-radius:18px;text-align:center;color:#806b6c;line-height:1.7}
+.video-note strong{display:block;color:#a94361;font-family:'Playfair Display',serif;font-size:1.25rem;margin-bottom:6px}.memory-card{background:white;border-radius:16px;padding:9px;box-shadow:0 10px 25px #6d37420d;cursor:pointer;transition:.2s}.memory-card:hover{transform:translateY(-5px)}.memory-card img{width:100%;height:260px;object-fit:cover;object-position:top;border-radius:10px;display:block}.memory-card p{font-size:.9rem;text-align:center;color:#805d65;margin:10px 5px 5px}
 .note{max-width:800px;margin:0 auto;background:white;border:1px solid #f3d5d4;border-radius:25px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 45px #8b4b5310;line-height:1.95;font-size:1.03rem}.note p{margin:0 0 15px}.note .sign{font-family:'Playfair Display',serif;color:#ad4d67;font-size:1.6rem;text-align:right;margin:20px 0 0}
 footer{text-align:center;padding:35px 20px 55px;color:#9c7a7d;font-size:.9rem}.heart{color:#e66b87}
 .lightbox{position:fixed;inset:0;background:#1d1017e8;z-index:10;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.show{display:flex}.lightbox img{max-width:min(92vw,900px);max-height:86vh;object-fit:contain;border-radius:12px}.close{position:absolute;right:22px;top:18px;background:#ffffff20;color:#fff;border:1px solid #ffffff60;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
@@ -41,15 +43,56 @@ footer{text-align:center;padding:35px 20px 55px;color:#9c7a7d;font-size:.9rem}.h
 .hidden{display:none!important}
 @media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.photo-card img{height:245px}.memories{grid-template-columns:repeat(2,1fr)}.memory-card img{height:210px}section{padding:60px 15px}}
 @media(max-width:430px){.gallery{grid-template-columns:1fr 1fr}.photo-card img{height:210px}.memories{grid-template-columns:1fr 1fr}.memory-card img{height:185px}.hero-card{border-radius:24px}.note{font-size:.97rem}}
+
+.lock-screen{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(circle at 15% 15%,#ffe3d8,transparent 34%),radial-gradient(circle at 85% 80%,#ffdce8,transparent 35%),linear-gradient(135deg,#fff8f1,#ffedf0);transition:opacity .55s ease,visibility .55s ease}
+.lock-screen.unlocked{opacity:0;visibility:hidden;pointer-events:none}
+.lock-card{width:min(420px,100%);padding:32px 25px;text-align:center;background:#ffffffdc;border:1px solid #fff;border-radius:28px;box-shadow:0 24px 70px #9f53601f;backdrop-filter:blur(12px)}
+.lock-emoji{font-size:3.2rem;animation:lockFloat 2.8s ease-in-out infinite}
+@keyframes lockFloat{50%{transform:translateY(-8px) rotate(4deg)}}
+.lock-card h2{font-family:'Playfair Display',serif;color:#a94361;font-size:2rem;margin:9px 0}
+.lock-card p{color:#806b6c;line-height:1.6;margin:8px 0 20px}
+.pin-dots{display:flex;justify-content:center;gap:13px;margin:20px 0}
+.pin-dot{width:13px;height:13px;border:2px solid #d98b9c;border-radius:50%;background:transparent;transition:.2s}
+.pin-dot.filled{background:#d96f89;transform:scale(1.12)}
+.pin-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:270px;margin:0 auto}
+.pin-key{height:54px;border:1px solid #f1d2d7;background:#fff8f8;color:#8d4a5d;border-radius:15px;font-size:1.15rem;font-weight:700;cursor:pointer;transition:.15s}
+.pin-key:hover{background:#ffe8ed;transform:translateY(-2px)}
+.pin-key:active{transform:scale(.96)}
+.pin-key.action{font-size:.9rem;color:#a66a73}
+.pin-error{min-height:22px;color:#c64d69!important;font-size:.88rem;margin:10px 0 0!important}
+.pin-hint{font-size:.78rem;color:#a98b8e!important;margin:13px 0 0!important}
+body.locked{overflow:hidden}
+
 </style>
 </head>
-<body>
+<body class="locked">
+
+<div class="lock-screen" id="lock-screen" role="dialog" aria-modal="true" aria-labelledby="lock-title">
+ <div class="lock-card">
+  <div class="lock-emoji">🎀🔒</div>
+  <div class="kicker">A little surprise awaits</div>
+  <h2 id="lock-title">For Arika di 💗</h2>
+  <p>Someone made something special for you.<br>Enter the 4-digit secret code to open it.</p>
+  <div class="pin-dots" id="pin-dots" aria-label="Four digit passcode">
+   <span class="pin-dot"></span><span class="pin-dot"></span><span class="pin-dot"></span><span class="pin-dot"></span>
+  </div>
+  <div class="pin-pad" id="pin-pad">
+   <button class="pin-key" data-digit="1">1</button><button class="pin-key" data-digit="2">2</button><button class="pin-key" data-digit="3">3</button>
+   <button class="pin-key" data-digit="4">4</button><button class="pin-key" data-digit="5">5</button><button class="pin-key" data-digit="6">6</button>
+   <button class="pin-key" data-digit="7">7</button><button class="pin-key" data-digit="8">8</button><button class="pin-key" data-digit="9">9</button>
+   <button class="pin-key action" data-action="clear">Clear</button><button class="pin-key" data-digit="0">0</button><button class="pin-key action" data-action="back">⌫</button>
+  </div>
+  <p class="pin-error" id="pin-error" aria-live="polite"></p>
+  <p class="pin-hint">A tiny key to a whole lot of love ✨</p>
+ </div>
+</div>
+
 <header class="hero" id="home">
  <span class="float f1">🌷</span><span class="float f2">✨</span><span class="float f3">💗</span><span class="float f4">🎀</span>
  <div class="hero-card">
   <div class="boy-wrap"><div class="character-friends">
-   <img class="boy" src="assets/boy-avatar.png" alt="A little cartoon boy in a brown jacket">
-   <img class="girl-character" src="assets/raffu-girl-character.webp" alt="A cute cartoon girl with headphones and a pink backpack">
+   <img class="boy" src="./assets/boy-avatar.png" alt="A little cartoon boy in a brown jacket">
+   <img class="girl-character" src="./assets/raffu-girl-character.webp" alt="A cute cartoon girl with headphones and a pink backpack">
   </div></div>
   <div class="speech">Hey Arika di aka Raffu di! 💌</div>
   <div class="kicker">A little surprise, made with love</div>
@@ -74,7 +117,7 @@ footer{text-align:center;padding:35px 20px 55px;color:#9c7a7d;font-size:.9rem}.h
   <h3>A voice note, just for you</h3>
   <p>Words on a screen are nice, but I wanted you to hear this message in my own voice. Press play, di. 🥹</p>
   <audio controls preload="metadata">
-   <source src="assets/raffu-voice-message.m4a" type="audio/mp4">
+   <source src="./assets/raffu-voice-message.m4a" type="audio/mp4">
    Your browser does not support audio playback. Please try another browser.
   </audio>
   <p style="font-size:.82rem;margin-top:12px">A little message from your Cyber bro ❤️</p>
@@ -84,28 +127,37 @@ footer{text-align:center;padding:35px 20px 55px;color:#9c7a7d;font-size:.9rem}.h
 <section id="explore">
  <div class="section-head"><div class="kicker">A tiny photo album</div><h2>Let's explore! 📸</h2><p>Some pictures of my favourite badmosh. Every photo has its own little vibe.</p></div>
  <div class="gallery">
-  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-01.jpg" alt="Arika taking a mirror selfie"><p>My cute & smart badmosh sis 💗</p></div>
-  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-02.jpg" alt="Arika in a green outfit"><p>Green looks so lovely on you 🌿</p></div>
-  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-03.jpg" alt="Arika in a blue saree"><p>Queen energy, di 👑</p></div>
-  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-04.jpg" alt="Arika in a pink jacket"><p>Cutie alert! 🎀</p></div>
-  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-05.jpg" alt="Arika in a peach top"><p>Pretty in peach ✨</p></div>
-  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-06.jpg" alt="Arika outdoors in a blue dress"><p>Simple, sweet, sunshine ☀️</p></div>
-  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-07.jpg" alt="Arika in a light blue suit"><p>That graceful smile 💫</p></div>
-  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-08.jpg" alt="A photo of Arika and her brother"><p>Sibling vibes forever 🫂</p></div>
-  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-09.jpg" alt="Arika smiling in a green outfit"><p>Our little sunshine 🌻</p></div>
-  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-10.jpg" alt="A Rakhi collage"><p>A bond full of love ❤️</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="./assets/photo-01.jpg" alt="Arika taking a mirror selfie"><p>My cute & smart badmosh sis 💗</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="./assets/photo-02.jpg" alt="Arika in a green outfit"><p>Green looks so lovely on you 🌿</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="./assets/photo-03.jpg" alt="Arika in a blue saree"><p>Queen energy, di 👑</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="./assets/photo-04.jpg" alt="Arika in a pink jacket"><p>Cutie alert! 🎀</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="./assets/photo-05.jpg" alt="Arika in a peach top"><p>Pretty in peach ✨</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="./assets/photo-06.jpg" alt="Arika outdoors in a blue dress"><p>Simple, sweet, sunshine ☀️</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="./assets/photo-07.jpg" alt="Arika in a light blue suit"><p>That graceful smile 💫</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="./assets/photo-08.jpg" alt="A photo of Arika and her brother"><p>Sibling vibes forever 🫂</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="./assets/photo-09.jpg" alt="Arika smiling in a green outfit"><p>Our little sunshine 🌻</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="./assets/photo-10.jpg" alt="A Rakhi collage"><p>A bond full of love ❤️</p></div>
  </div>
 </section>
 
 <section id="memories">
  <div class="section-head"><div class="kicker">WePlay days & little moments</div><h2>Our memories 🎮</h2><p>From random game rooms to chats, birthday surprises and our Cyber Janta Party madness.</p></div>
  <div class="memories">
-  <div class="memory-card"><img src="assets/memory-11.jpg" alt="WePlay group room screenshot"><p>Our little gang online 🫶</p></div>
-  <div class="memory-card"><img src="assets/memory-12.jpg" alt="Birthday celebration in a game room"><p>Birthday room celebrations 🎂</p></div>
-  <div class="memory-card"><img src="assets/memory-13.jpg" alt="A chat screenshot"><p>Those caring words 💌</p></div>
-  <div class="memory-card"><img src="assets/memory-14.jpg" alt="A post and conversation screenshot"><p>Advice from my wise di 🌷</p></div>
-  <div class="memory-card"><img src="assets/memory-15.jpg" alt="Another birthday game room"><p>Celebrating our people 🎉</p></div>
-  <div class="memory-card"><img src="assets/memory-16.jpg" alt="Cyber Janta Party moments"><p>Cyber Janta Party 😂</p></div>
+  <div class="memory-card"><img src="./assets/memory-11.jpg" alt="WePlay group room screenshot"><p>Our little gang online 🫶</p></div>
+  <div class="memory-card"><img src="./assets/memory-12.jpg" alt="Birthday celebration in a game room"><p>Birthday room celebrations 🎂</p></div>
+  <div class="memory-card"><img src="./assets/memory-13.jpg" alt="A chat screenshot"><p>Those caring words 💌</p></div>
+  <div class="memory-card"><img src="./assets/memory-14.jpg" alt="A post and conversation screenshot"><p>Advice from my wise di 🌷</p></div>
+  <div class="memory-card"><img src="./assets/memory-15.jpg" alt="Another birthday game room"><p>Celebrating our people 🎉</p></div>
+  <div class="memory-card"><img src="./assets/memory-16.jpg" alt="Cyber Janta Party moments"><p>Cyber Janta Party 😂</p></div>
+ </div>
+</section>
+
+<section id="video-memories">
+ <div class="section-head"><div class="kicker">Moving memories</div><h2>Video memories 🎬</h2><p>Little moments are even sweeter when they move.</p></div>
+ <div class="video-note">
+  <strong>Videos are waiting for your clips 💗</strong>
+  Abhi tak mujhe actual video files nahi mili hain — jo WePlay memories share hui thi, woh screenshots thi. 
+  Apni MP4 videos bhej do, main unhe yahan playable video cards ke roop mein add kar dunga.
  </div>
 </section>
 
@@ -122,6 +174,14 @@ footer{text-align:center;padding:35px 20px 55px;color:#9c7a7d;font-size:.9rem}.h
 
 <div class="lightbox" id="lightbox" onclick="closeLightbox()"><button class="close" aria-label="Close" onclick="closeLightbox()">×</button><img id="lightbox-img" alt="Expanded memory"></div>
 <script>
+document.querySelectorAll('img').forEach(img=>{
+ img.addEventListener('error',()=>{
+  img.style.background='#fff0f2';
+  img.style.objectFit='contain';
+  img.alt='Image not found — upload the complete assets folder with index.html';
+  img.title='Check that the assets folder was uploaded beside index.html';
+ });
+});
 function celebrate(){
  for(let i=0;i<65;i++){
   const el=document.createElement('span');el.className='confetti';
@@ -137,5 +197,40 @@ document.querySelectorAll('.photo-card img,.memory-card img').forEach(img=>{
 });
 function closeLightbox(){document.getElementById('lightbox').classList.remove('show')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+
+const birthdayPin='7052';
+let enteredPin='';
+const lockScreen=document.getElementById('lock-screen');
+const pinDots=[...document.querySelectorAll('.pin-dot')];
+const pinError=document.getElementById('pin-error');
+function refreshPinDots(){pinDots.forEach((dot,i)=>dot.classList.toggle('filled',i<enteredPin.length))}
+function addPinDigit(digit){
+ if(enteredPin.length>=4)return;
+ enteredPin+=digit;refreshPinDots();pinError.textContent='';
+ if(enteredPin.length===4){
+  if(enteredPin===birthdayPin){
+   pinError.textContent='Unlocked! Happy Birthday, di! 💗';
+   document.body.classList.remove('locked');
+   setTimeout(()=>{lockScreen.classList.add('unlocked');celebrate()},450);
+  }else{
+   pinError.textContent='Oops! That code is not correct. Try again 💗';
+   enteredPin='';setTimeout(refreshPinDots,450);
+  }
+ }
+}
+document.querySelectorAll('.pin-key').forEach(key=>{
+ key.addEventListener('click',()=>{
+  if(key.dataset.digit!==undefined)addPinDigit(key.dataset.digit);
+  else if(key.dataset.action==='clear'){enteredPin='';pinError.textContent='';refreshPinDots()}
+  else if(key.dataset.action==='back'){enteredPin=enteredPin.slice(0,-1);pinError.textContent='';refreshPinDots()}
+ });
+});
+document.addEventListener('keydown',e=>{
+ if(lockScreen.classList.contains('unlocked'))return;
+ if(/^[0-9]$/.test(e.key))addPinDigit(e.key);
+ else if(e.key==='Backspace'){enteredPin=enteredPin.slice(0,-1);pinError.textContent='';refreshPinDots()}
+ else if(e.key==='Escape'){enteredPin='';pinError.textContent='';refreshPinDots()}
+});
+
 </script>
 </body></html>
