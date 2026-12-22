@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4eb">
+<title>Happy Birthday, Arika di! 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--ink:#38252b;--rose:#e96d87;--pink:#ffe2e8;--cream:#fff8f1;--gold:#d9a84e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit}.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:30px 18px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#ffe4d5,transparent 30%),radial-gradient(circle at 85% 75%,#ffdce7,transparent 34%),linear-gradient(135deg,#fff8f1,#ffedf0)}
+.float{position:absolute;opacity:.55;animation:drift 7s ease-in-out infinite;font-size:clamp(20px,4vw,36px)}.f1{top:12%;left:9%}.f2{top:20%;right:10%;animation-delay:1s}.f3{bottom:13%;left:15%;animation-delay:2s}.f4{bottom:18%;right:12%;animation-delay:3s}
+@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+.hero-card{width:min(900px,100%);text-align:center;position:relative;z-index:1;padding:clamp(24px,5vw,52px);border:1px solid #fff;background:#ffffffc9;backdrop-filter:blur(10px);border-radius:32px;box-shadow:0 24px 70px #9f53601a}
+.boy-wrap{height:clamp(155px,27vw,235px);display:flex;align-items:flex-end;justify-content:center;position:relative}
+.boy{height:100%;max-width:210px;object-fit:contain;object-position:bottom;animation:hello 2.8s ease-in-out infinite;filter:drop-shadow(0 12px 10px #6b3d2a25)}
+.character-friends{height:100%;display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,3vw,24px)}
+.girl-character{height:88%;max-width:min(38vw,205px);width:auto;object-fit:contain;object-position:bottom;border-radius:22px;animation:hello 3.2s ease-in-out infinite .3s;filter:drop-shadow(0 12px 10px #6b3d2a20)}
+.voice-card{max-width:720px;margin:28px auto 0;padding:24px;background:linear-gradient(135deg,#fff1f3,#fff9f1);border:1px solid #f3cbd2;border-radius:22px;text-align:center}
+.voice-card .voice-icon{font-size:2rem;margin-bottom:6px}
+.voice-card h3{font-family:'Playfair Display',serif;font-size:1.5rem;color:#a94361;margin:5px 0 8px}
+.voice-card p{color:#806b6c;line-height:1.65;margin:0 auto 16px}
+.voice-card audio{width:100%;max-width:560px;accent-color:#a94361}
+
+@keyframes hello{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+.speech{display:inline-block;margin:0 auto 15px;padding:13px 20px;background:#fff;border:1px solid #f7c8d1;border-radius:18px;box-shadow:0 8px 25px #b35d7020;font-weight:700;position:relative;animation:pop .8s both}
+.speech:after{content:"";position:absolute;bottom:-8px;left:50%;width:14px;height:14px;background:white;border-right:1px solid #f7c8d1;border-bottom:1px solid #f7c8d1;transform:translateX(-50%) rotate(45deg)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.94)}to{opacity:1;transform:none}}
+.kicker{color:#c06a7c;text-transform:uppercase;letter-spacing:3px;font-size:.72rem;font-weight:700}
+h1,h2{font-family:'Playfair Display',serif}h1{font-size:clamp(2.7rem,8vw,5.5rem);line-height:1.02;margin:12px 0;color:#a94361}h1 span{color:#e88c69}.hero-copy{max-width:650px;margin:18px auto 24px;line-height:1.8;color:#765b61}
+.primary,.secondary{border:0;border-radius:999px;padding:14px 24px;font-weight:700;cursor:pointer;transition:.2s}.primary{background:linear-gradient(110deg,#e86e89,#e89b69);color:white;box-shadow:0 10px 24px #e17d8c40}.primary:hover,.secondary:hover{transform:translateY(-3px)}.secondary{background:#fff0f2;color:#a94361;border:1px solid #f4c7d0}
+section{padding:80px 20px;max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:clamp(2.2rem,6vw,3.5rem);margin:8px 0;color:#a94361}.section-head p{color:#806b6c;line-height:1.7}
+.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0 35px}.tab{border:1px solid #f0c8ce;background:#fff;color:#94616b;padding:11px 20px;border-radius:99px;cursor:pointer;font-weight:700}.tab.active{background:#a94361;color:white;border-color:#a94361}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photo-card{background:#fff;padding:10px 10px 15px;border-radius:18px;box-shadow:0 10px 28px #6d37420d;transform:rotate(var(--tilt));transition:.25s}.photo-card:hover{transform:translateY(-7px) rotate(0deg);box-shadow:0 18px 35px #6d37421c}.photo-card img{width:100%;height:300px;object-fit:cover;border-radius:12px;display:block}.photo-card p{text-align:center;margin:12px 4px 0;font-family:'Playfair Display',serif;font-size:1.08rem;color:#8f5361}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.memory-card{background:white;border-radius:16px;padding:9px;box-shadow:0 10px 25px #6d37420d;cursor:pointer;transition:.2s}.memory-card:hover{transform:translateY(-5px)}.memory-card img{width:100%;height:260px;object-fit:cover;object-position:top;border-radius:10px;display:block}.memory-card p{font-size:.9rem;text-align:center;color:#805d65;margin:10px 5px 5px}
+.note{max-width:800px;margin:0 auto;background:white;border:1px solid #f3d5d4;border-radius:25px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 45px #8b4b5310;line-height:1.95;font-size:1.03rem}.note p{margin:0 0 15px}.note .sign{font-family:'Playfair Display',serif;color:#ad4d67;font-size:1.6rem;text-align:right;margin:20px 0 0}
+footer{text-align:center;padding:35px 20px 55px;color:#9c7a7d;font-size:.9rem}.heart{color:#e66b87}
+.lightbox{position:fixed;inset:0;background:#1d1017e8;z-index:10;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.show{display:flex}.lightbox img{max-width:min(92vw,900px);max-height:86vh;object-fit:contain;border-radius:12px}.close{position:absolute;right:22px;top:18px;background:#ffffff20;color:#fff;border:1px solid #ffffff60;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
+.confetti{position:fixed;top:-20px;z-index:20;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+.hidden{display:none!important}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.photo-card img{height:245px}.memories{grid-template-columns:repeat(2,1fr)}.memory-card img{height:210px}section{padding:60px 15px}}
+@media(max-width:430px){.gallery{grid-template-columns:1fr 1fr}.photo-card img{height:210px}.memories{grid-template-columns:1fr 1fr}.memory-card img{height:185px}.hero-card{border-radius:24px}.note{font-size:.97rem}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+ <span class="float f1">🌷</span><span class="float f2">✨</span><span class="float f3">💗</span><span class="float f4">🎀</span>
+ <div class="hero-card">
+  <div class="boy-wrap"><div class="character-friends">
+   <img class="boy" src="assets/boy-avatar.png" alt="A little cartoon boy in a brown jacket">
+   <img class="girl-character" src="assets/raffu-girl-character.webp" alt="A cute cartoon girl with headphones and a pink backpack">
+  </div></div>
+  <div class="speech">Hey Arika di aka Raffu di! 💌</div>
+  <div class="kicker">A little surprise, made with love</div>
+  <h1>Happy Birthday<br><span>Raffu di!</span> 🎂</h1>
+  <p class="hero-copy">Apko pata hai, kuch log life mein achanak aate hain… aur phir family jaise ban jaate hain. Aaj ka din unhi special logon mein se ek ke naam. 💗</p>
+  <button class="primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button>
+ </div>
+</header>
+
+<section id="letter">
+ <div class="section-head"><div class="kicker">From your annoying little bro</div><h2>A note for you, di 💌</h2><p>Thoda dil se, thoda late-night coding ke saath.</p></div>
+ <article class="note">
+  <p>Apko pata hai meri koi sagi bahen nahi hai. Ek thi jo ab nahi rahi… I think it was a God plan. But, but God ka ek aur plan tha — apko mujhse milana.</p>
+  <p>Destiny jab bhi kuch karti hai, mere saath achha hi karti hai. Iss baar jab destiny ne apko mujhse milaya, woh bhi us WePlay par, I never thought ki mujhe aap jaisi bahen mil jayegi.</p>
+  <p>Thank you, God, ke aap meri life mein aayi. Thank you di, mujhe apnepan ka ehsaas dene ke liye. Aap meri cute si, smart si, thodi badmosh aur bahut special sister ho. ❤️</p>
+  <p>And sorry di… Doc aur maine apko party dene ke liye plan kiya tha, but meri wajah se woh fail ho gaya. Pakka, party ka pending hisaab kabhi na kabhi clear karenge! 😭😂</p>
+  <p>Bas hamesha khush rehna, apne dreams ke peeche jaana, aur apni smile kabhi mat khona. Distance chahe jitna ho, sibling wali feeling same rahegi.</p>
+  <p class="sign">Happy Birthday, Raffu di!<br>— Your Cyber bro 🫶</p>
+ </article>
+ <div class="voice-card">
+  <div class="voice-icon">🎧💗</div>
+  <h3>A voice note, just for you</h3>
+  <p>Words on a screen are nice, but I wanted you to hear this message in my own voice. Press play, di. 🥹</p>
+  <audio controls preload="metadata">
+   <source src="assets/raffu-voice-message.m4a" type="audio/mp4">
+   Your browser does not support audio playback. Please try another browser.
+  </audio>
+  <p style="font-size:.82rem;margin-top:12px">A little message from your Cyber bro ❤️</p>
+ </div>
+</section>
+
+<section id="explore">
+ <div class="section-head"><div class="kicker">A tiny photo album</div><h2>Let's explore! 📸</h2><p>Some pictures of my favourite badmosh. Every photo has its own little vibe.</p></div>
+ <div class="gallery">
+  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-01.jpg" alt="Arika taking a mirror selfie"><p>My cute & smart badmosh sis 💗</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-02.jpg" alt="Arika in a green outfit"><p>Green looks so lovely on you 🌿</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-03.jpg" alt="Arika in a blue saree"><p>Queen energy, di 👑</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-04.jpg" alt="Arika in a pink jacket"><p>Cutie alert! 🎀</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-05.jpg" alt="Arika in a peach top"><p>Pretty in peach ✨</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-06.jpg" alt="Arika outdoors in a blue dress"><p>Simple, sweet, sunshine ☀️</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-07.jpg" alt="Arika in a light blue suit"><p>That graceful smile 💫</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-08.jpg" alt="A photo of Arika and her brother"><p>Sibling vibes forever 🫂</p></div>
+  <div class="photo-card" style="--tilt:-1deg"><img src="assets/photo-09.jpg" alt="Arika smiling in a green outfit"><p>Our little sunshine 🌻</p></div>
+  <div class="photo-card" style="--tilt:1deg"><img src="assets/photo-10.jpg" alt="A Rakhi collage"><p>A bond full of love ❤️</p></div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="section-head"><div class="kicker">WePlay days & little moments</div><h2>Our memories 🎮</h2><p>From random game rooms to chats, birthday surprises and our Cyber Janta Party madness.</p></div>
+ <div class="memories">
+  <div class="memory-card"><img src="assets/memory-11.jpg" alt="WePlay group room screenshot"><p>Our little gang online 🫶</p></div>
+  <div class="memory-card"><img src="assets/memory-12.jpg" alt="Birthday celebration in a game room"><p>Birthday room celebrations 🎂</p></div>
+  <div class="memory-card"><img src="assets/memory-13.jpg" alt="A chat screenshot"><p>Those caring words 💌</p></div>
+  <div class="memory-card"><img src="assets/memory-14.jpg" alt="A post and conversation screenshot"><p>Advice from my wise di 🌷</p></div>
+  <div class="memory-card"><img src="assets/memory-15.jpg" alt="Another birthday game room"><p>Celebrating our people 🎉</p></div>
+  <div class="memory-card"><img src="assets/memory-16.jpg" alt="Cyber Janta Party moments"><p>Cyber Janta Party 😂</p></div>
+ </div>
+</section>
+
+<section id="last">
+ <div class="section-head"><div class="kicker">One last thing</div><h2>Thx thx, di! 🥹</h2></div>
+ <article class="note">
+  <p>Thx thx di, you are my champ! I hope apka yeh din bahut achha jaye. Aap ache se apna day enjoy karo, खूब हँसो, खूब saari memories banao, aur cake ka ek extra piece meri taraf se kha lena. 🎂</p>
+  <p>Raat ke 2 baje yeh code kar raha hoon, bas socha ki birthday par aapko kuch aisa doon jo aap kabhi bhi open karke smile kar sako.</p>
+  <p>Once again, happiest birthday Arika di aka Raffu di. Stay blessed, stay happy, and keep being you. Love you, di! 💗</p>
+  <p class="sign">Forever your Cyber bro ✨</p>
+ </article>
+</section>
+<footer>Made with <span class="heart">♥</span> at 2 AM, especially for Raffu di. <br>Not a big gift, just a little reminder that you are loved. 🌙</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()"><button class="close" aria-label="Close" onclick="closeLightbox()">×</button><img id="lightbox-img" alt="Expanded memory"></div>
+<script>
+function celebrate(){
+ for(let i=0;i<65;i++){
+  const el=document.createElement('span');el.className='confetti';
+  el.textContent=['💗','✨','🌸','🎉','💕'][Math.floor(Math.random()*5)];
+  el.style.left=Math.random()*100+'vw';el.style.animationDuration=(3+Math.random()*3)+'s';
+  el.style.fontSize=(14+Math.random()*18)+'px';document.body.appendChild(el);
+  setTimeout(()=>el.remove(),6500);
+ }
+}
+window.addEventListener('load',()=>{celebrate();setTimeout(celebrate,900)});
+document.querySelectorAll('.photo-card img,.memory-card img').forEach(img=>{
+ img.addEventListener('click',()=>{document.getElementById('lightbox-img').src=img.src;document.getElementById('lightbox').classList.add('show')})
+});
+function closeLightbox(){document.getElementById('lightbox').classList.remove('show')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});
+</script>
+</body></html>
